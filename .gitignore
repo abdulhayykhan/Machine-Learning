@@ -1,3 +1,6 @@
 *.docx
 datasets/
 manual*.pdf
+.github/
+CCP/
+
